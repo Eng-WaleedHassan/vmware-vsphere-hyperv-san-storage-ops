@@ -1,0 +1,29 @@
+{
+  "cluster_name": "HQ-PROD-CLUSTER-01",
+  "hosts": [
+    {
+      "name": "NODE-01",
+      "pcpus": 32,
+      "ram_gb": 256
+    },
+    {
+      "name": "NODE-02",
+      "pcpus": 32,
+      "ram_gb": 256
+    },
+    {
+      "name": "NODE-03",
+      "pcpus": 32,
+      "ram_gb": 256
+    },
+    {
+      "name": "NODE-04",
+      "pcpus": 32,
+      "ram_gb": 256
+    }
+  ],
+  "allocated_vcpus": 280,
+  "allocated_ram_gb": 640,
+  "san_usable_tb": 24.0,
+  "san_used_tb": 15.8
+}

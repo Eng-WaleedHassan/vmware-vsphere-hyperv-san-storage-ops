@@ -1,0 +1,17 @@
+[
+  {
+    "name": "HQ-HV-NODE01",
+    "vendor": "HPE-iLO",
+    "oob_ip": "10.10.10.21"
+  },
+  {
+    "name": "HQ-HV-NODE02",
+    "vendor": "HPE-iLO",
+    "oob_ip": "10.10.10.22"
+  },
+  {
+    "name": "HQ-ESX-NODE01",
+    "vendor": "Dell-iDRAC",
+    "oob_ip": "10.10.10.31"
+  }
+]
